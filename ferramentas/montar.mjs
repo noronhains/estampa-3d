@@ -1,5 +1,5 @@
-// Monta o index.html: embute as estampas de estampas/ e refaz a assinatura dos scripts.
-// Uso: npm run montar  (depois de mexer em estampas/ ou em qualquer <script> da página)
+// Monta o index.html: embute as estampas de estampas/, as letras de fontes/ e refaz a assinatura dos scripts.
+// Uso: npm run montar  (depois de mexer em estampas/, em fontes/ ou em qualquer <script> da página)
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -17,7 +17,8 @@ export const assinaturas = (html) => [...html.matchAll(/<script(?: type="([^"]+)
   .map(([, , texto]) => `'sha256-${createHash('sha256').update(texto).digest('base64')}'`);
 
 export function montar(html) {
-  const comDados = html.replace(/(<script type="application\/json" id="dados-prontas">)[\s\S]*?(<\/script>)/, (_, abre, fecha) => abre + dados() + fecha);
+  const poe = (texto, id, conteudo) => texto.replace(new RegExp(`(<script type="application/json" id="${id}">)[\\s\\S]*?(</script>)`), (_, abre, fecha) => abre + conteudo + fecha);
+  const comDados = poe(poe(html, 'dados-prontas', dados()), 'dados-letras', le('fontes/letras.json').trim());
   return comDados.replace(/script-src [^;"]*/, () => 'script-src ' + assinaturas(comDados).join(' '));
 }
 
