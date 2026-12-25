@@ -1,0 +1,17 @@
+[
+  { "id": "ondas", "nome": "Ondas", "cores": 1, "minimo": 5, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "daruma", "nome": "Daruma", "cores": 3, "minimo": 5, "tinta": "#c5302b", "camisa": "#ffffff" },
+  { "id": "gato", "nome": "Gato", "cores": 1, "minimo": 3, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "torii-e-lua", "nome": "Torii e lua", "cores": 2, "minimo": 3, "tinta": "#d8452f", "camisa": "#22262f" },
+  { "id": "cerejeira", "nome": "Cerejeira", "cores": 1, "minimo": 3, "tinta": "#d9638a", "camisa": "#ffffff" },
+  { "id": "vento", "nome": "Vento", "kanji": "風", "cores": 1, "minimo": 4, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "fuji", "nome": "Monte Fuji", "cores": 2, "minimo": 3, "tinta": "#27406f", "camisa": "#ffffff" },
+  { "id": "folha-de-canhamo", "nome": "Folha de cânhamo", "cores": 1, "minimo": 5, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "onigiri", "nome": "Onigiri", "cores": 1, "minimo": 3, "tinta": "#f4ead2", "camisa": "#22262f" },
+  { "id": "coracao-de-pixel", "nome": "Coração de pixel", "cores": 1, "minimo": 3, "tinta": "#d8343f", "camisa": "#ffffff" },
+  { "id": "tomoe", "nome": "Tomoe", "cores": 1, "minimo": 6, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "cenoura", "nome": "Cenoura", "cores": 2, "minimo": 3, "tinta": "#ee7a1b", "camisa": "#ffffff" },
+  { "id": "coracao", "nome": "Coração", "kanji": "心", "cores": 1, "minimo": 3, "tinta": "#151515", "camisa": "#ffffff" },
+  { "id": "samurai", "nome": "Samurai", "kanji": "侍", "cores": 1, "minimo": 3, "tinta": "#b3282d", "camisa": "#ffffff" },
+  { "id": "sete-tesouros", "nome": "Sete tesouros", "cores": 1, "minimo": 5, "tinta": "#151515", "camisa": "#ffffff" }
+]
